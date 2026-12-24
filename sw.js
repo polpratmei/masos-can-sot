@@ -1,5 +1,5 @@
 /* Masos Can Sot sense internet. VERSIO la canvia xifra.ps1 cada vegada: així els mòbils agafen la versió nova sencera. */
-const VERSIO='20261224-164204';
+const VERSIO='20261224-184733';
 const CAU='masos-'+VERSIO,LLETRES='masos-lletres';
 const LOCAL=['./','manifest.webmanifest','icons/icon-180.png','icons/icon-192.png','icons/icon-512.png','contingut/meta.json','contingut/nucli.enc','contingut/veu.enc','contingut/fotos-1.enc','contingut/fotos-2.enc','contingut/fotos-3.enc'];
 const CSS='https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gloock&display=swap';

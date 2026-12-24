@@ -16,6 +16,7 @@
 <style id="est">
 *{box-sizing:border-box}html,body{height:100%}
 body{margin:0;background:#9ed8dc;color:#1b2a24;font:17px/1.5 Figtree,system-ui,sans-serif;overflow:auto}
+#sostre{position:fixed;z-index:2;top:0;left:0;right:0;height:max(12px,env(safe-area-inset-top));background:#9ed8dc}
 #porta{min-height:100%;display:grid;align-content:center;justify-items:center;gap:14px;padding:calc(24px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom));max-width:430px;margin:auto}
 #porta img{width:148px;height:148px;border-radius:34px}
 #porta h1{font:400 38px/1.1 Gloock,Georgia,serif;margin:0;color:#1b2a24}
@@ -28,6 +29,7 @@ button{font:600 18px Figtree,system-ui,sans-serif;min-height:52px;border:0;borde
 </style>
 </head>
 <body>
+<div id="sostre"></div>
 <div id="porta">
   <img src="icons/icon-512.png" alt="">
   <h1>Masos Can Sot</h1>
